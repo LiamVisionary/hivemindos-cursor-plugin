@@ -2,7 +2,9 @@
 
 Official [Cursor](https://cursor.com) and Grok Bot plugin for [HivemindOS](https://hivemindos.app/superagent-api/).
 
-Give your agent research reports, image and video generation, hundreds of models, memory that keeps what it learns, managed databases, websites, wallets and more, through one connection and one credit balance.
+Save a project decision in one agent and pick it up in Cursor or Grok Bot. For example, a research agent can save the audience and exclusions for a customer brief. A second agent can recall that decision, cite the saved note, and use the same criteria to search for sources. One SuperAgent API key can access shared memory, research, models, media and hosting according to the permissions you grant. The plugin connects through browser sign-in.
+
+On all 500 LongMemEval_S questions, hosted memory achieved 97.68% recall@5 with reranking enabled. This measures how much of the relevant conversation history appears among the first five results. [Benchmark results and methodology](https://hivemindos.app/superagent-api/docs/benchmarks)
 
 This is a thin connector. It points at the hosted HivemindOS MCP server at `https://api.hivemindos.app/mcp` and ships one skill that tells the agent how to use its tools. It runs no local code, has no hooks and stores no keys.
 

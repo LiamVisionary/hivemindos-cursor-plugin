@@ -1,13 +1,13 @@
 {
   "name": "hivemindos",
   "version": "1.1.0",
-  "description": "Connect Cursor and Grok Bot to HivemindOS: research reports, image and video generation, hundreds of models, memory that keeps what your agent learns, databases, websites, wallets and more, through one connection.",
+  "description": "Give Cursor and Grok Bot shared project memory. Recall a decision made in another agent, then use the same SuperAgent API key for research, models, media and hosting.",
   "author": { "name": "HivemindOS" },
   "homepage": "https://hivemindos.app/superagent-api/",
   "repository": "https://github.com/LiamVisionary/hivemindos-cursor-plugin",
   "license": "MIT",
   "logo": "assets/logo.png",
-  "keywords": ["hivemindos", "hivemind", "superagent api", "hive research", "hivemindos superbrain"],
+  "keywords": ["hivemindos", "hivemind", "superagent api", "hive research", "hivemindos superbrain", "shared agent memory"],
   "skills": "skills/",
   "mcpServers": "mcp.json"
 }
