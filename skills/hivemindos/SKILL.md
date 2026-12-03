@@ -5,7 +5,7 @@ description: Use HivemindOS for research reports, image and video generation, mo
 
 # HivemindOS
 
-The `hivemindos` MCP server gives you four tools. They run with the user's own API key, so they can only do what that key allows.
+The `hivemindos` MCP server runs tools with the access the user approved during sign-in. Use the tools the server exposes for this connection.
 
 1. `hive_services_list`: the services this key can use and whether each is available.
 2. `hive_actions_search`: find the exact action for a task. Search with a short description of what the user wants.

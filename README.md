@@ -2,20 +2,19 @@
 
 Official [Cursor](https://cursor.com) and Grok Bot plugin for [HivemindOS](https://hivemindos.app/superagent-api/).
 
-Give your agent research reports, image and video generation, hundreds of models, memory that keeps what it learns, managed databases, websites, wallets and more, through one key and one credit balance.
+Give your agent research reports, image and video generation, hundreds of models, memory that keeps what it learns, managed databases, websites, wallets and more, through one connection and one credit balance.
 
 This is a thin connector. It points at the hosted HivemindOS MCP server at `https://api.hivemindos.app/mcp` and ships one skill that tells the agent how to use its tools. It runs no local code, has no hooks and stores no keys.
 
 ## Install
 
-1. Create an API key at [hivemindos.app/superagent-api/console](https://hivemindos.app/superagent-api/console/#keys). Give it only the services this agent needs.
-2. In Cursor: Marketplace → search **HivemindOS** → Add. In Grok Bot: Settings → Plugins → search **HivemindOS** → Add.
-3. Under Plugins → Configure, set `HIVEMINDOS_API_KEY` to your key.
+1. Install the plugin from this repository using the local installation instructions below.
+2. Connect the **hivemindos** MCP server in your client. The client opens HivemindOS sign-in in your browser.
+3. Review the requested access and approve the connection. Your client completes the OAuth flow.
 
 ## What it connects to
 
-- Network: `https://api.hivemindos.app/mcp` only.
-- Credential: `HIVEMINDOS_API_KEY`, sent as `Authorization: Bearer <key>`. The key is yours to limit, rotate or revoke in the console.
+The remote MCP endpoint is `https://api.hivemindos.app/mcp`. Version 1.1 uses browser sign-in. When upgrading from version 1.0, reconnect once. A separately configured client can still use a restricted API key with the same endpoint. [Authentication guide](https://hivemindos.app/superagent-api/docs/authentication)
 
 ## Tools
 
@@ -34,7 +33,7 @@ For work that must stay private, point the server at `https://api.hivemindos.app
 cp -R . ~/.cursor/plugins/local/hivemindos
 ```
 
-Reload the window, set `HIVEMINDOS_API_KEY`, and connect the `hivemindos` MCP server.
+Reload the window and connect the `hivemindos` MCP server.
 
 ## Terms and support
 
